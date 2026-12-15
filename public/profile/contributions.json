@@ -1,7 +1,7 @@
 {
   "username": "Navn2025",
-  "generated_at": "2026-12-14",
-  "refreshed_at": "2026-12-14T14:57:01+00:00",
+  "generated_at": "2026-12-15",
+  "refreshed_at": "2026-12-15T19:52:28+00:00",
   "stats": {
     "total": 1094,
     "active_days": 142,
@@ -1837,6 +1837,11 @@
     },
     {
       "date": "2026-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
