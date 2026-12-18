@@ -1,8 +1,8 @@
 {
   "username": "Navn2025",
-  "generated_at": "2026-12-17",
-  "refreshed_at": "2026-12-17T06:41:33+00:00",
-  "public_repos": 78,
+  "generated_at": "2026-12-18",
+  "refreshed_at": "2026-12-18T05:57:43+00:00",
+  "public_repos": 80,
   "followers": 7,
   "stars": 7,
   "forks": 6,
@@ -24,6 +24,10 @@
       "count": 5
     },
     {
+      "name": "Rust",
+      "count": 2
+    },
+    {
       "name": "Kotlin",
       "count": 1
     },
@@ -36,5 +40,5 @@
       "count": 1
     }
   ],
-  "language_repos": 64
+  "language_repos": 66
 }
