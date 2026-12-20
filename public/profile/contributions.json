@@ -1,50 +1,15 @@
 {
   "username": "Navn2025",
-  "generated_at": "2026-12-19",
-  "refreshed_at": "2026-12-19T05:46:07+00:00",
+  "generated_at": "2026-12-20",
+  "refreshed_at": "2026-12-20T05:43:09+00:00",
   "stats": {
-    "total": 1104,
+    "total": 1105,
     "active_days": 144,
-    "current_streak": 2,
+    "current_streak": 3,
     "longest_streak": 15,
     "best_day": 251
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1862,6 +1827,11 @@
     },
     {
       "date": "2026-12-19",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 0,
       "level": 0
     }
