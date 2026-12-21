@@ -1,11 +1,11 @@
 {
   "username": "Navn2025",
-  "generated_at": "2026-12-20",
-  "refreshed_at": "2026-12-20T05:43:09+00:00",
+  "generated_at": "2026-12-21",
+  "refreshed_at": "2026-12-21T06:27:25+00:00",
   "stats": {
-    "total": 1105,
-    "active_days": 144,
-    "current_streak": 3,
+    "total": 1110,
+    "active_days": 146,
+    "current_streak": 5,
     "longest_streak": 15,
     "best_day": 251
   },
@@ -1832,8 +1832,13 @@
     },
     {
       "date": "2026-12-20",
-      "count": 0,
-      "level": 0
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "level": 1
     }
   ]
 }
